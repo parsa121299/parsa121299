@@ -281,7 +281,7 @@ An accounting and warehouse management application.
 
 ### LIKO TECHNOLOGIES
 
-**LIKO 🤝 AI — INFINITE SUCCESS LOOP**
+**LIKO — INFINITE SUCCESS LOOP**
 
 `THINK` → `BUILD` → `TEST` → `INNOVATE`
 
